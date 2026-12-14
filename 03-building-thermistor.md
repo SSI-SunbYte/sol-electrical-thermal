@@ -26,7 +26,7 @@ Instead of digital signals (`HIGH`/`LOW`), we will use **analog** signals to rea
 
 Open your Arduino IDE and update your code. We are introducing `Serial.begin(9600)` so the Arduino can talk to your laptop, and `analogRead()` to measure the voltage. 
 
-**Fill in the blanks (`___`) to complete the code:**
+**Once you have pasted the code below and clicked on upload, press Ctrl+Shift+M, you will see the serial monitor, Now pinch the thermistor and you should see the values change**
 
 ```cpp
 // 03: Reading the Thermistor
