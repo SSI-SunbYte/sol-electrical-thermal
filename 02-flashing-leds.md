@@ -27,7 +27,7 @@ Open the **Arduino IDE** on your laptop. Every Arduino program has two main part
 * `setup()`: Runs exactly once when the Arduino turns on. We use this to configure our pins.
 * `loop()`: Runs continuously forever. We use this to turn the LED on and off.
 
-Copy the following code into your Arduino IDE. **You will need to fill in the blanks (`___`) for the code to compile and work!**
+Copy the following code into your Arduino IDE. 
 
 ```cpp
 // 02: Flashing the Heater LED
