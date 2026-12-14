@@ -56,8 +56,8 @@ void loop() {
   delay(100); 
 }
 ```
-Once again press the arrow to **upload** it to you Arduino. Clicking on this symbol in the top right should open open the **Serial Plotter**.
+Once again press the arrow to **upload** it to you Arduino. Clicking on this symbol in the top right should open open the **Serial Monitor:**
 
-![alt text](image-3.png)
+![alt text](image-4.png)
 
-This plots the thermistor data sent from your Arduino on a graph. By pinching the thermistor with you fingers you should see the values change as the thermistor heats up. 
+You should now see a live feed of the values from the thermistor.

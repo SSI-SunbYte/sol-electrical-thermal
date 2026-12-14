@@ -1,4 +1,4 @@
-# 05 Challenges 
+# 5: Challenges 
 
 Congratulations! You have successfully built a functional Thermal Management System prototype for the SunbYte mission. 
 
@@ -15,17 +15,19 @@ Right now, your Serial Plotter is showing raw sensor values between `0` and `102
 **The Goal:** Convert your raw analog reading into a real temperature. 
 *Hint:* You will need to use a bit of math. Search the internet for "Arduino Thermistor Steinhart-Hart equation" or look for a simple thermistor conversion formula. You will need to know the fixed resistor value (10,000 ohms).
 
-## Challenge 3: Multi-Stage Heating
+## Challenge 4: Manual Override
+Spacecraft always have physical overrides in case the automatic sensors fail.
+
+**The Goal:** Ask an organizer for a push-button. Wire it up to your breadboard and a new digital pin. Change your code so that pressing and holding the button forces the LED to turn ON, regardless of what the thermistor is reading.
+
+## Challenge 5: Multi-Stage Heating
 In extreme environments, sometimes one heater isn't enough.
 
 **The Goal:** Add a second LED (and its resistor) to your breadboard and connect it to a new digital pin. Update your code so that:
 1. If the temperature is just *slightly* below the target, turn on **one** LED.
 2. If the temperature drops *drastically* below the target (e.g., an emergency freeze), turn on **both** LEDs!
 
-## Challenge 4: Manual Override
-Spacecraft always have physical overrides in case the automatic sensors fail.
 
-**The Goal:** Ask an organizer for a push-button. Wire it up to your breadboard and a new digital pin. Change your code so that pressing and holding the button forces the LED to turn ON, regardless of what the thermistor is reading.
 
 ---
 *Once you are done, please let someone form our team know and you can move onto the next activity!*
