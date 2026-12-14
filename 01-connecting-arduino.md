@@ -1,6 +1,6 @@
 # Basics of Arduino, Breadboards and setting it up
 
-Before we begin trying to make a dummy replica of Sunbyte's Thermal Management System, let us go through a small introduction about Arduino Uno and Breadboard!!!
+Before we start the activity let us go through a small introduction about Arduino Uno and Breadboard!!!
 
 # Arduino
 
