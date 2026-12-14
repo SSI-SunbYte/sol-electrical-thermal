@@ -12,11 +12,11 @@ Here is the list of components you need, if you feel anything is missing, go ahe
 
 ## Building the Circuit
 Just keep following the images that you see below and read the instructions with them and you can flex doing this entire workshop without anybody's help and fake being great at electronics: 
-1. Connect the resistor one end on I4 and the other on E4.![STEP 1](STP1.png)
-2. Connect the longer leg of the LED to D4, and the shorter one to C5.![STEP 2](STP2.png)
-3. Connect a wire from the digital Pin 2, to J4. Right next to your Resistor.![step 3](STP3.png)
-4. Connect a wire from B5 to the - blue rail hole **right next** to A5.![STEP 4](STP5.png)
-5. Connect the GND pin of the arduino to the first hole after the - sign, right next to a1. ![STEP 6](STP6.png)
+1. Connect the resistor one end on I4 and the other on E4.![STEP 1](STP1.jpeg)
+2. Connect the longer leg of the LED to D4, and the shorter one to C5.![STEP 2](STP2.jpeg)
+3. Connect a wire from the digital Pin 2, to J4. Right next to your Resistor.![step 3](STP3.jpeg)
+4. Connect a wire from B5 to the - blue rail hole **right next** to A5.![STEP 4](STP5.jpeg)
+5. Connect the GND pin of the arduino to the first hole after the - sign, right next to a1. ![STEP 6](STP6.jpeg)
 
 *(Refer to the diagram below to check your wiring)*  
 
