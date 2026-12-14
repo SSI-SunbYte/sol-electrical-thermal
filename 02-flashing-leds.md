@@ -2,7 +2,7 @@
 
 In the SunbYte project, we use resistive heaters to keep spacecraft components from freezing in the extreme cold of near-space. For this workshop, we will use a **Red LED** to represent our heater. When the LED is on, the "heater" is active!
 
-Here is the list of components you need:
+Here is the list of components you need, if you feel anything is missing, go ahead scream at the top of your lungs and someone should help you:
 * Arduino Uno
 * Breadboard
 * USB cable
@@ -11,14 +11,15 @@ Here is the list of components you need:
 * Jumper wires
 
 ## Building the Circuit
-
-1. **Connect Ground:** Run a black wire from one of the Arduino's `GND` pins to the negative (`-`) rail on your breadboard.
-2. **Place the LED:** Insert the LED into the breadboard. Note that the longer leg is positive (anode) and the shorter leg is negative (cathode).
-3. **Add the Resistor:** Connect the resistor from the LED's short leg (negative) to the ground rail (`-`). This prevents the LED from burning out by limiting the electrical current.
-4. **Connect the Signal:** Run a wire (e.g., green) from Arduino Digital Pin `1` to the row containing the LED's long leg (positive).
+Just keep following the images that you see below and read the instructions with them and you can flex doing this entire workshop without anybody's help and fake being great at electronics: 
+1. Connect the resistor one end on I4 and the other on E4.![STEP 1](STP1.png)
+2. Connect the longer leg of the LED to D4, and the shorter one to C5.![STEP 2](STP2.png)
+3. Connect a wire from the digital Pin 2, to J4. Right next to your Resistor.![step 3](STP3.png)
+4. Connect a wire from B5 to the - blue rail hole **right next** to A5.![STEP 4](STP5.png)
+5. Connect the GND pin of the arduino to the first hole after the - sign, right next to a1. ![STEP 6](STP6.png)
 
 *(Refer to the diagram below to check your wiring)*  
-![Activity A Task 2 Circuit](ACTIVITY-A-TASK-2.png)
+
 
 ## Writing the Code
 
@@ -31,29 +32,27 @@ Copy the following code into your Arduino IDE. **You will need to fill in the bl
 ```cpp
 // 02: Flashing the Heater LED
 
-// Let's tell the Arduino which pin our LED is connected to!
-// Replace the ___ with the digital pin number you used (e.g., 4).
-int heaterLED = ___; 
+// Let's tell the Arduino which pin our LED is connected to! In this case pin 2. 
+int heaterLED = 2; 
 
 void setup() {
-  // We need to tell the Arduino that our LED pin will send power OUT.
-  // Hint: Use the word OUTPUT.
-  pinMode(heaterLED, _______); 
+  // We need to tell the Arduino that our LED pin will send power OUT, pinMode allows us to do that. 
+  pinMode(heaterLED,OUTPUT ); 
 }
 
 void loop() {
   // 1. Turn the LED ON. 
   // In Arduino, 'HIGH' means sending power (turning it on).
-  digitalWrite(heaterLED, ____); 
+  digitalWrite(heaterLED, HIGH); 
   
   // 2. Keep it on for 1 second.
   // The delay() function uses milliseconds. (1000 milliseconds = 1 second).
-  delay(____); 
+  delay(1000); 
   
   // 3. Turn the LED OFF.
   // In Arduino, 'LOW' means stopping the power.
-  digitalWrite(_______, LOW); 
+  digitalWrite(heaterLED, LOW); 
   
   // 4. Wait for another second while it is off before the loop repeats.
-  delay(____); 
+  delay(1000); 
 }
