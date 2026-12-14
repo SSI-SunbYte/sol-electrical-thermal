@@ -1,4 +1,4 @@
-# Task 1: Flashing heater LEDs
+# 2: Flashing heater LED
 
 In the SunbYte project, we use resistive heaters to keep spacecraft components from freezing in the extreme cold of near-space. For this workshop, we will use a **Red LED** to represent our heater. When the LED is on, the "heater" is active!
 
@@ -23,7 +23,9 @@ Just keep following the images that you see below and read the instructions with
 
 ## Writing the Code
 
-Open the **Arduino IDE** on your laptop. Every Arduino program has two main parts:
+Open the **Arduino IDE** on your laptop. Click **File** in the top left, then **New Sketch**.
+ 
+Every Arduino program has two main parts:
 * `setup()`: Runs exactly once when the Arduino turns on. We use this to configure our pins.
 * `loop()`: Runs continuously forever. We use this to turn the LED on and off.
 
@@ -56,3 +58,10 @@ void loop() {
   // 4. Wait for another second while it is off before the loop repeats.
   delay(1000); 
 }
+```
+Click the arrow pointing right. This is how you upload your code to the Arduino.
+
+
+![alt text](image-1.png)
+
+You LED should be flashing on then off every second, representing the heater turning on and off. 

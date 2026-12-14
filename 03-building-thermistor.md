@@ -1,9 +1,9 @@
-# Task 2: Building the Thermistor Circuit
+# 3: Building the Thermistor Circuit
 
 
 In space, temperatures can fluctuate by hundreds of degrees. To prevent our spacecraft from freezing, we need a way to measure the temperature so we know when to turn our "heater" (the LED) on. 
 
-We will do this using a **Thermistor**—a special type of resistor that changes its resistance based on how hot or cold it is. 
+We will do this using a **Thermistor**, a special type of resistor that changes its resistance based on how hot or cold it is. 
 
 However, an Arduino cannot measure resistance directly; it can only measure *voltage*. To fix this, we will build a **Voltage Divider** by combining the thermistor with a resistor.
 
@@ -11,8 +11,7 @@ However, an Arduino cannot measure resistance directly; it can only measure *vol
 
 Keep your LED wired exactly as it was in the previous step. Now, let's add the sensor:
 
-## Building the Circuit
-Just keep following the images that you see below and read the instructions with them and you can flex doing this entire workshop without anybody's help and fake being great at electronics: 
+
 1. Connect a wire from the 5V pin of arduino to the top of the + sign rail, next to J1.![STEP 1](STP0.jpeg)
 2. Connect a wire from the hole of **+ sign rail, next to J11**, to J11.![STEP 1](STP1.jpeg)
 3. Connect the thermister with one end on I11 and the other on H11.![STEP 2](STP2.jpeg)

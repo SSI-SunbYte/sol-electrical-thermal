@@ -1,4 +1,4 @@
-# Basics of Arduino, Breadboards and setting it up
+# 1: Basics of Arduino and Breadboards 
 
 Before we start the activity let us go through a small introduction about Arduino Uno and Breadboard!!!
 
@@ -23,15 +23,17 @@ A breadboard is a rectangular plastic board with a grid of holes used for buildi
 ![Breadboard](Breadboard.png) 
 # How a Breadboard Works
 
-**Terminal Strips (The Middle Workspace):** The holes in the main area are grouped into short horizontal rows (typically 5 holes wide, labeled a-e and f-j). Hidden metal clips underneath connect these 5 holes together. If you plug two wires into the same numbered row, they are electrically connected.
+**Breadboard Tracers Map:** In this diagram you can see how the pins are connected internally.
 
-**Power Rails (The Edges):** The long vertical lines on the left and right sides are usually marked with a red line (+) for power and a blue or black line (-) for ground. Unlike the middle section, all the holes in a single vertical column are connected. This allows you to easily plug in multiple components that all need access to the same power source.
+<img width="256" height="192" alt="image" src="https://github.com/user-attachments/assets/7a6562e4-a336-4afb-8024-a78adf024e5b" />
+
+**Terminal Strips (The black lines):** The holes in the main area are grouped into short horizontal rows (typically 5 holes wide, labeled a-e and f-j). Hidden metal clips underneath connect these 5 holes together. If you plug two wires into the same numbered row, they are electrically connected.
+
+**Power Rails (The blue and red lines):** The long vertical lines on the left and right sides are usually marked with a red line (+) for power and a blue or black line (-) for ground. Unlike the middle section, all the holes in a single vertical column are connected. This allows you to easily plug in multiple components that all need access to the same power source.
 
 **The Center Trench:** The gap down the middle separates the left and right terminal strips. It is specifically designed to straddle microchips so their left pins and right pins don't accidentally connect (short-circuit) with each other.
 
-**Breadboard Tracers Map**
 
-<img width="256" height="192" alt="image" src="https://github.com/user-attachments/assets/7a6562e4-a336-4afb-8024-a78adf024e5b" />
 
 
 # How They Work Together
