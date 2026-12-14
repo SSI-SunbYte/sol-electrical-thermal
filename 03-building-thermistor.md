@@ -20,9 +20,6 @@ Just keep following the images that you see below and read the instructions with
 5. Connect your other resistor with one end at F11 and the other at B11, in series with the rest of your components.![STEP 4](STP4.jpeg)
 6. Connect a wire from A11 to the hole on the **- rail, right next to A11**. ![STEP 6](STP5.jpeg)
 
-*(Refer to the updated diagram below to check your wiring)*
-![Activity A Task 3 Circuit](ACTIVITY-A-TASK-3.png)
-
 ## Writing the Code
 
 Instead of digital signals (`HIGH`/`LOW`), we will use **analog** signals to read a range of values from our sensor. 
