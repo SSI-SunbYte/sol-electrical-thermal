@@ -11,11 +11,14 @@ However, an Arduino cannot measure resistance directly; it can only measure *vol
 
 Keep your LED wired exactly as it was in the previous step. Now, let's add the sensor:
 
-1. **Provide Power (5V):** Run a wire (e.g., red) from the Arduino's `5V` pin to the positive (`+`) rail on your breadboard.
-2. **Place the Thermistor:** Plug one leg of the blue thermistor into the 5V `+` rail, and the other leg into a new row on the breadboard (e.g., row 10).
-3. **Add the Resistor (Voltage Divider):** Connect the fixed resistor from the thermistor's row (row 10), across the middle gap of the breadboard, and into a new hole on the other side.
-4. **Connect to Ground:** Run a black wire from the end of the resistor to the ground (`-`) rail.
-5. **Connect the Signal:** Run a wire (e.g., green) from Arduino Analog Pin `A0` to the middle connection point between the thermistor and the resistor (e.g., row 10).
+## Building the Circuit
+Just keep following the images that you see below and read the instructions with them and you can flex doing this entire workshop without anybody's help and fake being great at electronics: 
+1. Connect a wire from the 5V pin of arduino to the top of the + sign rail, next to J1.![STEP 1](STP0.jpeg)
+2. Connect a wire from the hole of **+ sign rail, next to J11**, to J11.![STEP 1](STP1.jpeg)
+3. Connect the thermister with one end on I11 and the other on H11.![STEP 2](STP2.jpeg)
+4. Connect a wire from the Analog Pin 5,A5, to G11. **Right next to your Thermistor**.![step 3](STP3.jpeg)
+5. Connect your other resistor with one end at F11 and the other at B11, in series with the rest of your components.![STEP 4](STP4.jpeg)
+6. Connect a wire from A11 to the hole on the **- rail, right next to A11**. ![STEP 6](STP5.jpeg)
 
 *(Refer to the updated diagram below to check your wiring)*
 ![Activity A Task 3 Circuit](ACTIVITY-A-TASK-3.png)
@@ -32,8 +35,8 @@ Open your Arduino IDE and update your code. We are introducing `Serial.begin(960
 // 03: Reading the Thermistor
 
 // Define our pins
-int heaterLED = 4; 
-int thermistorPin = A0; 
+int heaterLED = 2; 
+int thermistorPin = A5; 
 
 // A variable to store the temperature data
 int thermistorValue = 0; 
@@ -47,10 +50,10 @@ void setup() {
 
 void loop() {
   // Read the analog voltage from the sensor (values range from 0 to 1023)
-  thermistorValue = analogRead(__________); 
+  thermistorValue = analogRead(thermistorPin); 
 
   // Print the value to the computer
-  Serial.println(_____________); 
+  Serial.println(thermistorValue); 
   
   // A small delay to stop the data from scrolling too fast
   delay(100); 
