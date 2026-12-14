@@ -11,7 +11,7 @@ We are going to use the **Serial Plotter** to graph our temperature data against
 We are going to combine our LED code and our Thermistor code into one final program. We will also add a simple `if/else` statement. This will act as our spacecraft's thermostat: if the temperature drops below our target, turn the heater (LED) on. If it's above the target, turn it off.
 
 To make the Arduino IDE draw two separate lines on the graph (one for the "Target" and one for the "Thermistor"), we have to format our `Serial.print` statements in a very specific way with commas and labels.
-**Once you have pasted the code and clicked on upload, go to tools > Serial Plotter. and you should see a graph similar to the one above as you pinch the thermistor**
+**Once you have pasted the code and clicked on upload, go to tools > Serial Plotter. and you should see a graph similar to the one above. As you pinch the thermistor, the value of thermistor will increase and the LED will stop lighting up and the moment you remove your fingers from the thermistor, the value shall go down & the LEDs shall light up again. **
 
 ```cpp
 // 04: The Complete Thermal Management System
