@@ -1,6 +1,6 @@
 # SOL Workshop - Thermal Management System.
 
-Welcome! By the end of this workshop you will have created a simulated of Sunbyte's Thermal Management system.
+Welcome! By the end of this workshop you will have created a simulated version of Sunbyte's Thermal Management system.
 
 The workshop is broken down into exercises to be done in order. Please read everything carefully and let us know if you need help :D
 
