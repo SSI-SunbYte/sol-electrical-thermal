@@ -1,10 +1,8 @@
 # SOL Workshop - Thermal Management System.
 
-Welcome! By the end of this workshop you will have created a dummy of Sunbyte's Thermal Management system.
+Welcome! By the end of this workshop you will have created a simulated of Sunbyte's Thermal Management system.
 
-The workshop is broken down into exercises to be done in order.
-
-Please read everything carefully. If you need any help, let us know :D
+The workshop is broken down into exercises to be done in order. Please read everything carefully and let us know if you need help :D
 
 
 | [How does a breadboard work!? ](01-connecting-arduino.md) |
