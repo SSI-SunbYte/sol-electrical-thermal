@@ -5,7 +5,7 @@ In the SunbYte project, we use resistive heaters to keep spacecraft components f
 You should have all the component you need in the bag you are given. Let us know if you find something is missing and we can sort it out.
 
 ## Building the Circuit
-When building on the circuit make sure the USB is disconnected from the Arduino.
+When building on the breadboard make sure the USB is disconnected from the Arduino.
 
 
 1. First use the jumper cables to connect the Arduino's 5V and GND to the 5V and GND rails on the  breadboard.
