@@ -17,8 +17,9 @@ When building on the circuit make sure the USB is disconnected from the Arduino.
 1. First use the jumper cables to connect the Arduino's 5V and GND to the 5V and GND rails on the  breadboard.
 <img src="image-6.png" alt="alt text" width="60%" />
 2. Add the LED and the 220 Ohm resistor to the breadboard (The resistor has 2 red stripes at one end). The LED's positive legs should be connected to  Pin 2 on the Arduino using jumper wire. <img src="image-10.png" alt="alt text" width="60%" />
+
 > [!WARNING]  
->Make sure positive leg of the  LED, is the one connected to the Arduino's pins. Connecting it the wrong way may cause the LED to break.  
+> Make sure positive leg of the  LED is the one connected to the Arduino's pins. Connecting it the wrong way may cause the LED to break.  
 > <img src="image-8.png" alt="alt text" width="20%" />
 
 ## Writing the Code
