@@ -2,13 +2,7 @@
 
 In the SunbYte project, we use resistive heaters to keep spacecraft components from freezing in the extreme cold of near-space. For this workshop, we will use a **Red LED** to represent our heater. When the LED is on, the "heater" is active!
 
-Here is the list of components you need. Hopefully you should have everything in the bag you are given. Let us know if not:
-* Arduino Uno
-* Breadboard
-* USB cable
-* 1x Red LED
-* 1x 220 Ohm Resistor
-* Jumper wires
+You should have all the component you need in the bag you are given. Let us know if you find something is missing and we can get you one.
 
 ## Building the Circuit
 When building on the circuit make sure the USB is disconnected from the Arduino.
@@ -59,7 +53,7 @@ void loop() {
   delay(1000); 
 }
 ```
-Click the arrow pointing right. This is how you upload your code to the Arduino.
+Plug in the Arduino via the USB cable. Then click the arrow pointing right at the top of Arduino IDE. This is how you upload your code to the Arduino.
 
 
 ![alt text](image-1.png)
