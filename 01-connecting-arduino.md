@@ -1,6 +1,6 @@
 # 1: Basics of Arduino and Breadboards 
 
-Before we start the activity, let us go through a small introduction about Arduino Uno and Breadboard!
+Before we start the activity, let us go through a small introduction about Arduino Uno and Breadboards!
 
 # Arduino
 
