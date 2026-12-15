@@ -2,7 +2,7 @@
 
 Congratulations! You have successfully built a functional Thermal Management System prototype for the SunbYte mission. 
 
-If you have finished early, here are a few advanced challenges to test your new hardware and coding skills. Pick any that takes your fancy. You will have to research and experiment to solve these!
+Pick a few challenges to try but keep in mind you need to leave time to do the second activity.  You will have to research and experiment to solve these!
 
 ## The "Flicker" Problem (Hysteresis)
 If you watch your LED closely when the temperature is *exactly* at your target value, you might notice it flickering on and off very rapidly. In a real spacecraft, turning a heater on and off 50 times a second would break the electronics!
