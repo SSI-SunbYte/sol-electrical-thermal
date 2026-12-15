@@ -28,7 +28,7 @@ A breadboard is a rectangular plastic board with a grid of holes used for buildi
 
 **Breadboard Tracers Map:** In this diagram you can see how the pins are connected internally.
 
-<img width="128" height="96" alt="image" src="https://github.com/user-attachments/assets/7a6562e4-a336-4afb-8024-a78adf024e5b" />
+<img  alt="image" src="https://github.com/user-attachments/assets/7a6562e4-a336-4afb-8024-a78adf024e5b" width="50%"/>
 
 **Terminal Strips (The black lines):** The holes in the main area are grouped into short horizontal rows (typically 5 holes wide, labeled a-e and f-j). Hidden metal clips underneath connect these 5 holes together. If you plug two wires into the same numbered row, they are electrically connected.
 
