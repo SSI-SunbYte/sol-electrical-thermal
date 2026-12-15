@@ -14,10 +14,10 @@ Keep your LED wired exactly as it was in the previous step. Now, let's add the s
 
 1. Connect a wire from the 5V pin of arduino to the top of the + sign rail, next to J1.![STEP 1](STP0.jpeg)
 2. Connect a wire from the hole of **+ sign rail, next to J11**, to J11.![STEP 1](STP1.jpeg)
-3. Connect the thermister with one end on I11 and the other on H11.![STEP 2](STP2.jpeg)
-4. Connect a wire from the Analog Pin 5,A5, to G11. **Right next to your Thermistor**.![step 3](STP3.jpeg)
-5. Connect your other resistor with one end at F11 and the other at B11, in series with the rest of your components.![STEP 4](STP4.jpeg)
-6. Connect a wire from A11 to the hole on the **- rail, right next to A11**. ![STEP 6](STP5.jpeg)
+3. Connect the thermister with one end on I11 and the other on H12.![STEP 2](STP2.jpeg)
+4. Connect a wire from the Analog Pin 5,A5, to G12. **Right next to your Thermistor**.![step 3](STP3.jpeg)
+5. Connect your other resistor with one end at F12 and the other at B12, in series with the rest of your components.![STEP 4](STP4.jpeg)
+6. Connect a wire from A12 to the hole on the **- rail, right next to A12**. ![STEP 6](STP5.jpeg)
 
 ## Writing the Code
 
