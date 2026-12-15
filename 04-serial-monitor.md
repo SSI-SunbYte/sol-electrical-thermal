@@ -50,10 +50,10 @@ void loop() {
   delay(100); 
 }
 ```
-Once again press the arrow to **upload** it to you Arduino. Clicking on this symbol in the top right should open open the **Serial Plotter:**
+Once again press the arrow to **upload** it to you Arduino. Clicking on this symbol in the top right should open open the **Serial Monitor:**
 
 ![alt text](image-5.png)
 
 After you do this the Arduino will start to plot the data from the thermistor. As you pinch the thermistor, the temperature will increase and the LED will stay on until the temperature reaches the threshold value.
 
-When the LEDs turns off (simulated heater off) release you fingers. As the thermistor cools down below the threshold the LED will turn on again starting the cycle again.
+When the LEDs turns off (simulated heater off) release you fingers. As the thermistor cools down below the threshold the LED will turn on starting the cycle again.
