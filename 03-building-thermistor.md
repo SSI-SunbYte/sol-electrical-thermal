@@ -14,7 +14,7 @@ Keep your LED wired exactly as it was in the previous step. Now, let's add the t
 - Add the thermistor and 10K Ohm resistor to the breadboard as shown in the picture (the resistor has brown stripe on both ends). 
 - Jumper wires should be used to connected one of the thermistor legs to 5V
 - Use another jumper wire to connect between the thermistor and resistor to pin A5 on the Arduino.
-![alt text](image-11.png)
+<img src="image-11.png" alt="alt text" width="60%" />
 
 ## Writing the Code
 
@@ -52,9 +52,3 @@ void loop() {
   // A small delay to stop the data from scrolling too fast
   delay(100); 
 }
-```
-Once again press the arrow to **upload** it to you Arduino. Clicking on this symbol in the top right should open open the **Serial Monitor:**
-
-![alt text](image-4.png)
-
-You should now see a live feed of the values from the thermistor.
