@@ -9,21 +9,18 @@ However, an Arduino cannot measure resistance directly; it can only measure *vol
 
 ## Building the Circuit
 
-Keep your LED wired exactly as it was in the previous step. Now, let's add the sensor:
+Keep your LED wired exactly as it was in the previous step. Now, let's add the thermistor circuit: 
 
-
-1. Connect a wire from the 5V pin of arduino to the top of the + sign rail, next to J1.![STEP 1](STP0.jpeg)
-2. Connect a wire from the hole of **+ sign rail, next to J11**, to J11.![STEP 1](STP1.jpeg)
-3. Connect the thermister with one end on I11 and the other on H12.![STEP 2](STP2.jpeg)
-4. Connect a wire from the Analog Pin 5,A5, to G12. **Right next to your Thermistor**.![step 3](STP3.jpeg)
-5. Connect your other resistor with one end at F12 and the other at B12, in series with the rest of your components.![STEP 4](STP4.jpeg)
-6. Connect a wire from A12 to the hole on the **- rail, right next to A12**. ![STEP 6](STP5.jpeg)
+- Add the thermistor and 10K Ohm resistor to the breadboard as shown in the picture (the resistor has brown stripe on both ends). 
+- Jumper wires should be used to connected one of the thermistor legs to 5V
+- Use another jumper wire to connect between the thermistor and resistor to pin A5 on the Arduino.
+![alt text](image-11.png)
 
 ## Writing the Code
 
 Instead of digital signals (`HIGH`/`LOW`), we will use **analog** signals to read a range of values from our sensor. 
 
-Open your Arduino IDE and update your code. We are introducing `Serial.begin(9600)` so the Arduino can talk to your laptop, and `analogRead()` to measure the voltage. 
+Open your Arduino IDE and update your code. We are introducing `Serial.begin(9600)` so the Arduino can talk to your laptop, and `analogRead()` to measure the voltage on the thermistor pin (A5). 
 
 
 Copy the following code into your Arduino IDE.

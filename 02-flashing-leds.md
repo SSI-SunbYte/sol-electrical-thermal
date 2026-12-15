@@ -2,24 +2,24 @@
 
 In the SunbYte project, we use resistive heaters to keep spacecraft components from freezing in the extreme cold of near-space. For this workshop, we will use a **Red LED** to represent our heater. When the LED is on, the "heater" is active!
 
-Here is the list of components you need, if you feel anything is missing, go ahead scream at the top of your lungs and someone should help you:
+Here is the list of components you need. Hopefully you should have everything in the bag you are given. Let us know if not:
 * Arduino Uno
 * Breadboard
 * USB cable
 * 1x Red LED
-* 1x Resistor
+* 1x 220 Ohm Resistor
 * Jumper wires
 
 ## Building the Circuit
-Just keep following the images that you see below and read the instructions with them and you can flex doing this entire workshop without anybody's help and fake being great at electronics: 
-1. Connect the resistor one end on I4 and the other on E4.![STEP 1](STP01.jpeg)
-2. Connect the longer leg of the LED to D4, and the shorter one to C5.![STEP 2](STP02.jpeg)
-3. Connect a wire from the digital Pin 2, to J4. Right next to your Resistor.![step 3](STP03.jpeg)
-4. Connect a wire from B5 to the - blue rail hole **right next** to A5.![STEP 4](STP04.jpeg)
-5. Connect the GND pin of the arduino to the first hole after the - sign, right next to a1. ![STEP 6](STP05.jpeg)
+When building on the circuit make sure the USB is disconnected from the Arduino.
 
-*(Refer to the diagram below to check your wiring)*  
 
+1. First use the jumper cables to connect the Arduino's 5V and GND to the 5V and GND rails on the  breadboard.
+![alt text](image-6.png)
+2. Add the LED and the 220 Ohm resistor to the breadboard (The resistor has 2 red stripes at one end). The LED's positive legs should be connected to  Pin 2 on the Arduino using jumper wire. ![alt text](image-10.png)
+> [!WARNING]  
+>Make sure positive leg of the  LED, is the one connected to the Arduino's pins. Connecting it the wrong way may cause the LED to break.  
+> ![alt text](image-8.png)
 
 ## Writing the Code
 
