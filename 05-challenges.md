@@ -29,5 +29,4 @@ In extreme environments, sometimes one heater isn't enough.
 
 
 
----
-*Once you are done, please let someone form our team know and you can move onto the next activity!*
+
