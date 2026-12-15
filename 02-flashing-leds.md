@@ -2,7 +2,7 @@
 
 In the SunbYte project, we use resistive heaters to keep spacecraft components from freezing in the extreme cold of near-space. For this workshop, we will use a **Red LED** to represent our heater. When the LED is on, the "heater" is active!
 
-You should have all the component you need in the bag you are given. Let us know if you find something is missing and we can get you one.
+You should have all the component you need in the bag you are given. Let us know if you find something is missing and we can sort it out.
 
 ## Building the Circuit
 When building on the circuit make sure the USB is disconnected from the Arduino.
