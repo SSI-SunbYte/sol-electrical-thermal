@@ -14,7 +14,7 @@ The workshop is broken down into exercises to be done in order. Please read ever
 | [2: Flashing Heater LED](02-flashing-leds.md) |
 | [3: Building the Thermistor Circuit](03-building-thermistor.md) |
 | [4: Controlling Temperature](04-serial-monitor.md) |
-| [5: Challenges - For Nerds](05-challenges.md) |
+| [5: Challenges ](05-challenges.md) |
 
 
 Move on to the second activity when your done:  
