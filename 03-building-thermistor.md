@@ -52,3 +52,9 @@ void loop() {
   // A small delay to stop the data from scrolling too fast
   delay(100); 
 }
+```
+Once again press the arrow to **upload** it to you Arduino. Clicking on this symbol in the top right should open open the **Serial Monitor:**
+
+![alt text](image-4.png)
+
+You should now see a live feed of the values from the thermistor.
