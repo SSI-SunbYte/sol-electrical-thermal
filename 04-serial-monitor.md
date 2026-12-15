@@ -22,7 +22,7 @@ int thermistorPin = A5;
 
 // Target threshold (must be between 0 and 1023 for analogRead)
 // Adjust this to sit just above or below your room-temperature reading
-int targetValue = 500; 
+int targetValue = 550; 
 
 void setup() {
   pinMode(heaterLED, OUTPUT);
