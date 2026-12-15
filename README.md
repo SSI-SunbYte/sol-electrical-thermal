@@ -1,6 +1,6 @@
-# SOL Workshop - Thermal Management System.
+# Activity 1: Thermal Management System.
 
-Welcome! By the end of this workshop you will have created a simulated version of Sunbyte's Thermal Management system.
+Welcome! By the end of this activity you will have created a simulated version of Sunbyte's Thermal Management system.
 
 The workshop is broken down into exercises to be done in order. Please read everything carefully and let us know if you need help :D
 
@@ -15,3 +15,7 @@ The workshop is broken down into exercises to be done in order. Please read ever
 | [3: Building the Thermistor Circuit](03-building-thermistor.md) |
 | [4: Controlling Temperature](04-serial-monitor.md) |
 | [6: Challenges - For Nerds](05-challenges.md) |
+
+
+Move on to the second activity when your done:  
+[Activity 2: Solar Control and Tracking](https://github.com/SSI-SunbYte/sol-electrical-control/blob/main/README.md)
