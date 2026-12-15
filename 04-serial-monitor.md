@@ -15,7 +15,7 @@ We want the Arduino IDE draw two separate lines on the graph (one for the "Targe
 Copy the following code into your Arduino IDE.
 
 ```cpp
-// 04: The Complete Thermal Management System
+// 4: The Complete Thermal Management System
 
 int heaterLED = 2; 
 int thermistorPin = A5; 
