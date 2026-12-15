@@ -7,7 +7,6 @@ The workshop is broken down into exercises to be done in order. Please read ever
 
 
 
-
 | Exercises: |
 | :--- |
 | [1: Basics of Arduino and Breadboards ](01-connecting-arduino.md) |
